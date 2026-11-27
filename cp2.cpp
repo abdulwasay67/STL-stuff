@@ -6,7 +6,7 @@ int main() {
     int arr[] = {10, 20, 30 ,40, 50, 60, 70, 80, 90};
     int target = 80;
 
-    //checking automation....
+    //this fuckinggggggga:gggggg bullshit just wont work omg!
 
     int left = 0;
     int right = 8;
