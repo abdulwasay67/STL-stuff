@@ -1,2 +1,2 @@
-# STL-stuff
+# cp-stuff
 learning competitive programming
