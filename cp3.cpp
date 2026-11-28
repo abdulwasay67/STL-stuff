@@ -4,17 +4,12 @@ using namespace std;
 
 int main() {
     int arr[5] = {1, 35, 20, 5, 7};
-    int left = 0;
-    int right = 4;
 
-    while (left < right) {
-        swap(arr[left], arr[right]);
-        left++;
-        right--;
+    int sum = 0;
+
+    for(int i=0; i < 5; i++){
+        sum += arr[i];
     }
 
-    for (int i = 0; i < 5; i++) {
-        cout << arr[i] << " ";
-    }
-    cout << endl;
+    cout << sum;
 }
